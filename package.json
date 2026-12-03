@@ -52,7 +52,11 @@
     "web-ext": "^10.8.0"
   },
   "resolutions": {
-    "deepmerge": "file:vendor/deepmerge"
+    "deepmerge": "file:vendor/deepmerge",
+    "**/@typescript-eslint/typescript-estree/minimatch": "11.0.8",
+    "**/@jest/core/@jest/reporters/glob/minimatch": "11.0.8",
+    "**/@jest/core/jest-config/glob/minimatch": "11.0.8",
+    "**/@jest/core/jest-runtime/glob/minimatch": "11.0.8"
   },
   "webExt": {
     "verbose": false,
