@@ -11,7 +11,7 @@
 
 Pywalfox does a great job theming the Firefox UI ~ toolbar, tabs, the works. But the moment you load a website, you're back to whatever colors that site decided on. This fork fixes that by pushing your Color palette into websites too, via CSS custom properties injected at page load. And since it hot reloads, running pywalfox update updates every open tab on the spot ~ no explicit tab refresh needed.
 
-<details>
+<details open>
 <summary><b>Video demonstrations</b></summary>
 
 https://github.com/user-attachments/assets/f9cf5f40-42a5-422a-853c-ce30cd1558c8
