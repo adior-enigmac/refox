@@ -59,7 +59,8 @@
     "**/@jest/core/@jest/reporters/glob/minimatch": "11.0.30",
     "**/@jest/core/jest-config/glob/minimatch": "11.0.30",
     "**/@jest/core/jest-runtime/glob/minimatch": "11.0.30",
-    "**/css-what": "8.1.0"
+    "**/css-what": "8.1.0",
+    "**/svgo/css-select/domutils": "4.1.2"
   },
   "webExt": {
     "verbose": false,
