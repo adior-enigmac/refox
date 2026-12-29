@@ -55,10 +55,10 @@
     "deepmerge": "file:vendor/deepmerge",
     "**/domutils": "4.1.0",
     "**/css-what": "8.1.0",
-    "**/@typescript-eslint/typescript-estree/minimatch": "11.0.8",
-    "**/@jest/core/@jest/reporters/glob/minimatch": "11.0.8",
-    "**/@jest/core/jest-config/glob/minimatch": "11.0.8",
-    "**/@jest/core/jest-runtime/glob/minimatch": "11.0.8"
+    "**/@typescript-eslint/typescript-estree/minimatch": "11.0.10",
+    "**/@jest/core/@jest/reporters/glob/minimatch": "11.0.10",
+    "**/@jest/core/jest-config/glob/minimatch": "11.0.10",
+    "**/@jest/core/jest-runtime/glob/minimatch": "11.0.10"
   },
   "webExt": {
     "verbose": false,
