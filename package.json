@@ -32,6 +32,7 @@
     "@types/jest": "^30.0.0",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
+    "deepmerge": "file:vendor/deepmerge",
     "eslint": "^8.57.1",
     "eslint-config-airbnb-typescript": "^18.0.0",
     "eslint-plugin-import": "^2.32.0",
@@ -52,13 +53,7 @@
     "web-ext": "^10.8.0"
   },
   "resolutions": {
-    "deepmerge": "file:vendor/deepmerge",
-    "**/domutils": "4.1.0",
-    "**/css-what": "8.1.0",
-    "**/@typescript-eslint/typescript-estree/minimatch": "11.0.10",
-    "**/@jest/core/@jest/reporters/glob/minimatch": "11.0.10",
-    "**/@jest/core/jest-config/glob/minimatch": "11.0.10",
-    "**/@jest/core/jest-runtime/glob/minimatch": "11.0.10"
+    "jszip": "3.10.2"
   },
   "webExt": {
     "verbose": false,
