@@ -10,3 +10,4 @@ check_version_update.txt
 /temp_omni
 audit_refox.js
 /zen/
+.zen_install.sh
